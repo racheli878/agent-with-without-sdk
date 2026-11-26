@@ -1,0 +1,6 @@
+google-genai>=2.34
+google-adk>=2.15
+streamlit>=1.67
+plotly>=6.0
+pydantic>=2.10
+python-dotenv>=1.0

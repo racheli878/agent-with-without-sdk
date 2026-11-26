@@ -1,0 +1,14 @@
+# ערכת נושא בהירה לממשק
+[theme]
+base = "light"
+primaryColor = "#B8975A"
+backgroundColor = "#F7F3EC"
+secondaryBackgroundColor = "#FBF6EC"
+textColor = "#2B2B30"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
