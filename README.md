@@ -82,3 +82,10 @@ common.Session  ── הכלים: next_slot · save_answer · create_thinking_q
   לקריאה בודדת עם JSON, קריאה ישירה ל-`generate_content` קצרה ופשוטה לא פחות.
 - **הרוב משותף:** הלוגיקה העסקית (סוללה, ראיות, ציונים, הוראות) לא תלויה ב-SDK בכלל, ולכן ההפרש
   נמדד רק בקבצי המנוע.
+
+## הרצה בענן (Streamlit Community Cloud)
+
+1. נכנסים ל-https://share.streamlit.io ומתחברים עם GitHub.
+2. Create app, בוחרים את המאגר, ענף `main` וקובץ `app.py`.
+3. ב-Advanced settings > Secrets מדביקים: `GEMINI_API_KEY = "המפתח"`.
+4. Deploy. אין צורך ב-NETFREE בענן.

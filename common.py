@@ -12,6 +12,13 @@ import dimensions as D
 
 # ---------- הגדרות ----------
 load_dotenv()  # טוען את GEMINI_API_KEY מקובץ .env
+# בענן (Streamlit Cloud) המפתח נשמר ב-Secrets ולא בקובץ .env, אז מעתיקים אותו למשתני הסביבה
+try:
+    import streamlit as st
+    if "GEMINI_API_KEY" in st.secrets:
+        os.environ.setdefault("GEMINI_API_KEY", st.secrets["GEMINI_API_KEY"])
+except Exception:
+    pass  # הרצה מקומית בלי Secrets: המפתח מגיע מ-.env
 API_KEY = os.getenv("GEMINI_API_KEY", "")  # שתי הספריות קוראות את המפתח מהשם הזה
 os.environ.setdefault("GOOGLE_GENAI_USE_VERTEXAI", "FALSE")  # להשתמש ב-Gemini API ולא בענן
 

@@ -122,7 +122,7 @@ def welcome():
       <div class="hero-meta"><span>כ-40 דקות</span><i></i><span>44 שאלות ומשימות</span><i></i><span>דוח אישי מלא</span></div>
     </section>''')
     if not C.API_KEY:
-        st.warning("לא נמצא מפתח API. יש להוסיף לקובץ .env שורה: GEMINI_API_KEY=המפתח")
+        st.warning("לא נמצא מפתח API. יש להוסיף לקובץ .env (או ל-Secrets בענן) שורה: GEMINI_API_KEY=המפתח")
     _, mid, _ = st.columns([1, 1.4, 1])
     if mid.button("התחלת האבחון", type="primary", use_container_width=True):
         ss.screen = "init"
